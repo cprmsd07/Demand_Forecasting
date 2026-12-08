@@ -1,0 +1,8 @@
+[33mff77534[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfeature/day2-eda-friend[m[33m, [m[1;31morigin/feature/day2-eda-friend[m[33m)[m Day 2: trend, seasonality and store/item comparison (friend)
+[33m50b279f[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m, [m[1;32mfeature/baselines-friend[m[33m)[m Merge pull request #3 from cprmsd07/fix/day-of-week
+[33m094a85a[m Use day_of_week instead of deprecated dayofweek
+[33mf8ef37e[m Merge pull request #2 from cprmsd07/feature/day1-eda
+[33m22edb84[m Day 1: load dataset and first EDA
+[33m058a929[m Merge pull request #1 from cprmsd07/setup/project-structure
+[33m83d5dfd[m Add project structure, gitignore and requirements
+[33m11c0889[m Initial commit
